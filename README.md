@@ -7,11 +7,10 @@
 
 ---
 
-### 🌟 About Me  
-- 🔭 I’m currently working on **[Your Project Name]**  
+### 🌟 About Me   
 - 🌱 I’m learning **JavaScript, React, Node.js**  
 - 💬 Ask me about **Web Development, API, JavaScript**  
-- 📫 How to reach me: **your.email@example.com**  
+- 📫 How to reach me: **farisuljihan@gmail.com**  
 - ⚡ Fun fact: **I love popcorn while coding 🍿**  
 
 ---
